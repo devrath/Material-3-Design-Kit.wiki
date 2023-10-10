@@ -3,12 +3,12 @@
 
 | Contents |
 | -------- |
-| Demo representation |
-| Normal Button |
-| Elevated Button |
-| FilledTonal Button |
-| Outlined Button |
-| Text Button |
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#demo-representation) |
+| [Normal Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#normal-button) |
+| [Elevated Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#elevated-button) |
+| [FilledTonal Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#filledtonal-button) |
+| [Outlined Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#outlined-button) |
+| [Text Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#text-button) |
 
 </div>
 
