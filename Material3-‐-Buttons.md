@@ -1,7 +1,7 @@
 
 <div align="center">
 
-| Contents |
+| **`Contents`** |
 | -------- |
 | [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#demo-representation) |
 | [Normal Button](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Buttons#normal-button) |
