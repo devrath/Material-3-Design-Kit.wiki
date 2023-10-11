@@ -3,11 +3,10 @@
 
 | **`Contents`** |
 | -------- |
-| [Demo representation]() |
-| [Checkboxes]() |
-| [Switches]() |
-| [Radio Buttons]() |
-
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Selection-UI-components#demo-representation) |
+| [Checkboxes](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Selection-UI-components#checkboxes) |
+| [Switches](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Selection-UI-components#switches) |
+| [Radio Buttons](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Selection-UI-components#radio-buttons) |
 
 </div>
 
