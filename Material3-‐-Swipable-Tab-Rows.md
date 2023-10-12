@@ -3,10 +3,8 @@
 
 | **`Contents`** |
 | -------- |
-| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-TextField#demo-representation) |
-| [TextField](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-TextField#textfield---normal-one) |
-| [OutlinedTextField](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-TextField#outlinedtextfield---that-has-borders) |
-
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Swipable-Tab-Rows#demo-representation) |
+| [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Swipable-Tab-Rows#code) |
 </div>
 
 ## `Demo representation`
