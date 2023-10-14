@@ -2,9 +2,9 @@
 
 | **`Contents`** |
 | -------- |
-| [When to use Material3 toolbar]() |
-| [Demo representation]() |
-| [Code]() |
+| [When to use Material3 toolbar](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Toolbar#when-to-use-material3-toolbar) |
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Toolbar#demo-representation) |
+| [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Toolbar#code) |
 </div>
 
 ## `When to use Material3 toolbar`
