@@ -2,7 +2,7 @@
 
 | **`Contents`** |
 | -------- |
-| [When we can use a Material3 toolbar]() |
+| [When to use Material3 toolbar]() |
 | [Demo representation]() |
 | [Code]() |
 </div>
