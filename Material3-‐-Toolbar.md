@@ -8,7 +8,9 @@
 </div>
 
 ## `When to use Material3 toolbar`
-
+* This is used when we need to distinguish between the screens we are at
+* We also notice when used with a list-composable, when we slowly scroll the toolbar color lightens. This is a match with material-3 standards.
+* The toolbar contains actions like `back-action` on the left and any other actions on right similar to menu that we had in xml.
 
 ## `Demo representation`
 
