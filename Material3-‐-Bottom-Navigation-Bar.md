@@ -103,7 +103,7 @@ private fun CurrentScreen() {
 }
 ```
 
-**NavigationGraph.kt**
+**NavigationGraph.kt** `It contains all a navigation host that holds all the screen composables`
 ```kotlin
 // Navigation graph: Contains all the screens as composable in a NavHost
 @Composable
@@ -125,7 +125,7 @@ fun NavigationGraph(navController: NavHostController) {
 }
 ``
 
-**BottomNavContent.kt**
+**BottomNavContent.kt** `Content composable that holds scaffold that in turn holds bottom bar and navigation host`
 ```kotlin
 @Composable
 fun BottomNavContent(modifier: Modifier = Modifier) {
@@ -183,7 +183,7 @@ fun BottomNavContent(modifier: Modifier = Modifier) {
     }
 }
 ```
-**BottomNavigationBarActivity.kt**
+**BottomNavigationBarActivity.kt** `Activity that contains a single composable holding the content of the screen`
 ```kotlin
 class BottomNavigationBarActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -215,7 +215,3 @@ fun CurrentScreenPreview() {
     }
 }
 ```
-
-
-
-
