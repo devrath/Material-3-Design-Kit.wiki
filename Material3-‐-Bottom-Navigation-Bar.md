@@ -9,6 +9,7 @@
 </div>
 
 ## `Observation`
+* We use the bottom navigation bar when there is a minimum of 3 tabs and a maximum of 5 
 
 ## `Demo representation`
 
