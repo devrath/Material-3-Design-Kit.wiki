@@ -20,6 +20,7 @@
 | ---------------- | ------------------ |
 | <img src="https://github.com/devrath/Material-3-Design-Kit/blob/main/Assets/Buttons/buttons_material_light.gif" width="190" height="360"/> | <img src="https://github.com/devrath/Material-3-Design-Kit/blob/main/Assets/Buttons/buttons_material_dark.gif" width="190" height="360"/> |
 
+</div>
 
 ## `Code`
 
