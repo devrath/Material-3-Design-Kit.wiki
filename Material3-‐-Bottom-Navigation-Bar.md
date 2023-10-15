@@ -11,6 +11,9 @@
 ## `Observation`
 * We use the bottom navigation bar when there is a minimum of 3 tabs and a maximum of 5 
 
+![Untitled Diagram drawio](https://github.com/devrath/Material-3-Design-Kit/assets/1456191/ca89928d-b1ad-44f0-a927-e54ac540323c)
+
+
 ## `Demo representation`
 
 <div align="center">
