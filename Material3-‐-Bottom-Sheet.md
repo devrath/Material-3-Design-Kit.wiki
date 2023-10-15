@@ -3,6 +3,7 @@
 | **`Contents`** |
 | -------- |
 | [When to use Material3 Bottom Sheet](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Sheet#when-to-use-material3-bottom-sheet) |
+| [Types of Bottom Sheet](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Sheet#types-of-bottom-sheet) |
 | [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Sheet#demo-representation) |
 | [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Sheet#code) |
 </div>
@@ -132,6 +133,3 @@ fun BottomSheetContent() {
     }
 }
 ```
-
-
-
