@@ -3,10 +3,12 @@
 | **`Contents`** |
 | -------- |
 | [Observation]() |
-| [Demo representation]() |
-| [Code]() |
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Navigation-Bar#demo-representation) |
+| [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Navigation-Bar#code) |
 
 </div>
+
+## `Observation`
 
 ## `Demo representation`
 
