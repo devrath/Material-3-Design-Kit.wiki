@@ -2,12 +2,14 @@
 
 | **`Contents`** |
 | -------- |
-| [When to use Material3 toolbar]() |
+| [When to use Material3 Bottom Sheet]() |
 | [Demo representation]() |
 | [Code]() |
 </div>
 
-## `When to use Material3 toolbar`
+## `When to use Material3 Bottom Sheet`
+* As the name indicates it's a sheet that slides from the bottom.
+* The user can click outside and it will dismiss and it can be dismissed by sliding the sheet to the bottom.
 
 
 ## `Demo representation`
