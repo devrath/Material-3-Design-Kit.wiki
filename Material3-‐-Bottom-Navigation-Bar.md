@@ -129,6 +129,7 @@ fun NavigationGraph(navController: NavHostController) {
 ``
 
 **BottomNavContent.kt** `Content composable that holds scaffold that in turn holds bottom bar and navigation host`
+
 ```kotlin
 @Composable
 fun BottomNavContent(modifier: Modifier = Modifier) {
