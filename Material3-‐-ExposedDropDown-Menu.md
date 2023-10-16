@@ -2,8 +2,8 @@
 
 | **`Contents`** |
 | -------- |
-| [Demo representation]() |
-| [Code]() |
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-ExposedDropDown-Menu#demo-representation) |
+| [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-ExposedDropDown-Menu#code) |
 
 </div>
 
