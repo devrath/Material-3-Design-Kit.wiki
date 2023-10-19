@@ -2,9 +2,9 @@
 
 | **`Contents`** |
 | -------- |
-| [Observation]() |
-| [Demo representation]() |
-| [Code]() |
+| [Observation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-BottomAppBar#observation) |
+| [Demo representation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-BottomAppBar#demo-representation) |
+| [Code](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-BottomAppBar#code) |
 
 
 </div>
@@ -12,7 +12,7 @@
 ## `Observation`
 * We use the `bottom app bar` when we want to perform an action within the same screen
 * If we want to open another screen on click of the icon then as per material guidelines, we need to use the [Botton Navigation Bar](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-Bottom-Navigation-Bar)
-* Also if there are more than three actions, then the left most `Icon` becomes a `drop selection` where we can add multiple selections.
+* Also if there are more than three actions, then the leftmost `Icon` becomes a `drop selection` where we can add multiple selections.
 
 
 ## `Demo representation`
