@@ -2,7 +2,7 @@
 
 | **`Contents`** |
 | -------- |
-| [Observation]() |
+| [Observation](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-AlertDialog#observation) |
 | [Demo representation]() |
 | [TextField](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-TextField#textfield---normal-one) |
 | [OutlinedTextField](https://github.com/devrath/Material-3-Design-Kit/wiki/Material3-%E2%80%90-TextField#outlinedtextfield---that-has-borders) |
@@ -23,7 +23,10 @@
 </div>
 
 
-## `Code` - `Alert dialog with icon, text, description and two action buttons`
+## `Code` 
+
+`Alert dialog with icon, text, description, and two action buttons`
+
 ```kotlin
 @Composable
 fun ScreenContent(modifier: Modifier = Modifier) {
